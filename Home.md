@@ -11,4 +11,4 @@
 * component（変数）の収集
 * 変数のvalue
 * SMT solver （location変数）
-* synthesis
+* [[synthesis]]
