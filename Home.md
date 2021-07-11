@@ -17,3 +17,7 @@
 * component（変数）の収集
 * 変数のvalue
 * SMT solver （location変数）
+* 戦略
+  * ML: add, move
+  * DF: del
+  * UAF: move
