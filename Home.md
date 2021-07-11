@@ -13,4 +13,3 @@
 * 変数のvalue
 * SMT solver （location変数）
 * [[synthesis]]
-* [[insert patch]]
