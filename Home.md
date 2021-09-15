@@ -21,3 +21,8 @@
   * ML: add, move
   * DF: del
   * UAF: move
+# 関連研究
+* ICSE
+ * [SAVER](https://dl.acm.org/doi/10.1145/3377811.3380323)
+* FSE
+ * [MemFix](https://dl.acm.org/doi/10.1145/3236024.3236079)
