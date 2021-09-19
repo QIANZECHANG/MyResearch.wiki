@@ -22,7 +22,17 @@
   * DF: del
   * UAF: move
 # 関連研究
-* ICSE
- * [SAVER](https://dl.acm.org/doi/10.1145/3377811.3380323)
-* FSE
- * [MemFix](https://dl.acm.org/doi/10.1145/3236024.3236079)
+* static memory error repair 
+  * [SAVER](https://dl.acm.org/doi/10.1145/3377811.3380323)
+  * [MemFix](https://dl.acm.org/doi/10.1145/3236024.3236079)
+  * [SAPRHP](https://dl.acm.org/doi/10.1145/3180155.3180250)
+* semantic based
+  * [CPR](https://dl.acm.org/doi/10.1145/3453483.3454051)
+  * [ExtractFix](https://dl.acm.org/doi/10.1145/3418461)
+  * [CSAR](https://ieeexplore.ieee.org/document/8449568)
+  * [SPRURI](https://dl.acm.org/doi/10.1145/3180155.3180247)
+* search based
+  * [SketchFix](https://ieeexplore.ieee.org/document/8453056)
+  * [VarFix](https://dl.acm.org/doi/10.1145/3468264.3468600)
+  * [S3](https://dl.acm.org/doi/10.1145/3106237.3106309)
+
