@@ -35,4 +35,8 @@
   * [SketchFix](https://ieeexplore.ieee.org/document/8453056)
   * [VarFix](https://dl.acm.org/doi/10.1145/3468264.3468600)
   * [S3](https://dl.acm.org/doi/10.1145/3106237.3106309)
-
+# command
+* delete comment
+```
+    gcc -fpreprocessed -dD -E *.c | grep -v "#"
+```
