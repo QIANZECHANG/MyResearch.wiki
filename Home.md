@@ -38,5 +38,5 @@
 # command
 * delete comment
 ```
-    gcc -fpreprocessed -dD -E *.c | grep -v "#"
+    gcc -fpreprocessed -dD -E *.c | sed "/#/c\ " | sed "1d"
 ```
