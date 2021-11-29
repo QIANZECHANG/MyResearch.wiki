@@ -40,3 +40,7 @@
 ```
     gcc -fpreprocessed -dD -E *.c | sed "/#/c\ " | sed "1d"
 ```
+# environment
+* clang: 12.0.0
+* infer: v0.15.0-821a8db (same with SAVER)
+* python: 3.6.0
